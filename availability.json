@@ -247,8 +247,6 @@
         },
         "VipsGeneral": {
             "libres": [
-                "Vip1",
-                "Vip2",
                 "Vip3",
                 "Vip4",
                 "Vip5",
@@ -648,8 +646,11 @@
                 "Vip399",
                 "Vip400"
             ],
-            "ocupados": []
+            "ocupados": [
+                "Vip1",
+                "Vip2"
+            ]
         }
     },
-    "last_updated_utc": "2026-11-29T02:35:32.926227+00:00"
+    "last_updated_utc": "2026-11-29T18:40:15.960907+00:00"
 }
