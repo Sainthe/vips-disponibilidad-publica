@@ -13,21 +13,14 @@
         },
         "Entrada Spawn": {
             "libres": [
-                "VIP-2"
-            ],
-            "ocupados": [
                 "VIP-1",
+                "VIP-2",
                 "VIP-3"
-            ]
+            ],
+            "ocupados": []
         },
         "Bar Spawn": {
             "libres": [
-                "VIP-11",
-                "VIP-13",
-                "VIP-14",
-                "VIP-15"
-            ],
-            "ocupados": [
                 "VIP-4",
                 "VIP-5",
                 "VIP-6",
@@ -35,12 +28,16 @@
                 "VIP-8",
                 "VIP-9",
                 "VIP-10",
-                "VIP-12"
-            ]
+                "VIP-11",
+                "VIP-12",
+                "VIP-13",
+                "VIP-14",
+                "VIP-15"
+            ],
+            "ocupados": []
         },
         "Zona de Escalera": {
-            "libres": [],
-            "ocupados": [
+            "libres": [
                 "VIP-16",
                 "VIP-17",
                 "VIP-18",
@@ -50,11 +47,11 @@
                 "VIP-22",
                 "VIP-23",
                 "VIP-24"
-            ]
+            ],
+            "ocupados": []
         },
         "Stage": {
-            "libres": [],
-            "ocupados": [
+            "libres": [
                 "VIP-1",
                 "VIP-2",
                 "VIP-3",
@@ -66,11 +63,11 @@
                 "VIP-30",
                 "VIP-31",
                 "VIP-32"
-            ]
+            ],
+            "ocupados": []
         },
         "Pasillo VIP": {
-            "libres": [],
-            "ocupados": [
+            "libres": [
                 "VIP-4",
                 "VIP-5",
                 "VIP-6",
@@ -81,18 +78,19 @@
                 "VIP-11",
                 "VIP-12",
                 "VIP-13"
-            ]
+            ],
+            "ocupados": []
         },
         "Back Stage": {
-            "libres": [],
-            "ocupados": [
+            "libres": [
                 "VIP-14",
                 "VIP-15",
                 "VIP-16",
                 "VIP-17",
                 "VIP-18",
                 "VIP-19"
-            ]
+            ],
+            "ocupados": []
         },
         "Exterior": {
             "libres": [
@@ -116,6 +114,8 @@
                 "VIP-2",
                 "VIP-3",
                 "VIP-4",
+                "VIP-5",
+                "VIP-6",
                 "VIP-7",
                 "VIP-8",
                 "VIP-9",
@@ -123,14 +123,11 @@
                 "VIP-11",
                 "VIP-12",
                 "VIP-13",
-                "VIP-14"
-            ],
-            "ocupados": [
-                "VIP-5",
-                "VIP-6",
+                "VIP-14",
                 "VIP-31",
                 "VIP-32"
-            ]
+            ],
+            "ocupados": []
         }
     },
     "IslaDelPecado": {
@@ -655,5 +652,5 @@
             ]
         }
     },
-    "last_updated_utc": "2026-12-06T16:10:05.929737+00:00"
+    "last_updated_utc": "2026-12-06T16:22:14.500740+00:00"
 }
